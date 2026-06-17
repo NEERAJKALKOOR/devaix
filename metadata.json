@@ -1,0 +1,6 @@
+{
+  "name": "MindTrace",
+  "description": "AI memory layer for developers. Track, search, and understand project context across files, meetings, decisions, and diffs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
